@@ -7,7 +7,10 @@ def main():
     secret_key = os.getenv("MY_SECRET_KEY", "No secret set")
 
     print(f"Public says: {public_msg}")
-    print(f"Secret length is: {len(secret_key)}")
+    if secret_key:
+        print(f"Secret length is: {len(secret_key)}")
+    else:
+        print("Secret key is not set.")
 
 if __name__ == "__main__":
     main()

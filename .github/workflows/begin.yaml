@@ -1,0 +1,14 @@
+name: Print Env
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  print-env:
+    runs-on: ubuntu-latest
+    env:
+      PUBLIC_MESSAGE: "Hello from a public environment variable!"
+    steps:
+      - name: Print public environment variable
+        run: echo "The public message is: $PUBLIC_MESSAGE"
